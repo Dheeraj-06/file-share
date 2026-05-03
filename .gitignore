@@ -1,0 +1,16 @@
+# Environment variables (Hide your ImageKit private keys!)
+.env
+
+# Local SQLite database
+db/
+*.sqlite3
+*.db
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment 
+venv/
+env/
